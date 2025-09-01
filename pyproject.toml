@@ -1,0 +1,20 @@
+[project]
+name = "openai-stockpicker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.35.0",
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.1",
+    "httpx>=0.27.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["stockpicker*"]
